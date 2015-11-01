@@ -26,10 +26,10 @@ This is a collection of webpages that work well as screensavers.
 ## Shaders
 
 * [Plasma Triangle](http://glslsandbox.com/e#28514.0) (todo: make bouncy)
-* [Galaxy](https://www.shadertoy.com/view/Xsl3zX)
+* [Galaxy](https://www.shadertoy.com/view/Xsl3zX) (todo: proper fullscreen)
 * [Purple Space Zoom](http://glslsandbox.com/e#28423.0)
-* [Vortex](https://www.shadertoy.com/view/4lX3zl) (this looks really ugly atm; todo: warp your desktop)
+* [Vortex](https://www.shadertoy.com/view/llSSRt) (todo: proper fullscreen, warp your desktop)
 
 -----------------
 
-Ah, you know what would be cool? If instead of this wiki page there was an in-app catalogue with screenshots and tags (e.g. transparent, 3d, 2d, shader, retro, halloween) and all that...
+Ah, you know what would be cool? If instead of this wiki page there was an in-app catalogue with screenshots and tags (e.g. transparent, 3d, 2d, shader, retro, halloween, physics, interactive) and comments and ratings and all that...
