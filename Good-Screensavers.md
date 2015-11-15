@@ -41,6 +41,7 @@ This is a collection of webpages that work well as screensavers.
 ## Other
 
 * [The Return of the Flying Toasters](http://www.masswerk.at/flyer/?8,md,clr)
+* [Infinite Zoom](http://www.infinitezoom.net/) (2D, but made with THREE.js)
 
 -----------------
 
