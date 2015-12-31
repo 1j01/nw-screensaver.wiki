@@ -6,12 +6,17 @@ This is a collection of webpages that work well as screensavers.
 * [Shadertoy](https://www.shadertoy.com/) (really impressive collection of shaders, but they don't get fullscreened well; this may warrant some special casing)
 * [ThreeJS.org](http://threejs.org/)
 * [Chrome Experiments](https://www.chromeexperiments.com/)
+* [codedoodl.es](http://codedoodl.es/) (copy `document.querySelector("iframe").src` for best results)
 
 ## Canvas 2D
 
 * [js1k tentacles](http://acko.net/files/making-of-js1k/1024b.html) ([original version](http://acko.net/files/making-of-js1k/1022b.html), [blog post](http://acko.net/blog/js1k-demo-the-making-of/))
 * [js1k Buggy Island](http://js1k.com/2014-dragons/demo/1966)
 * [Arkadia](http://www.arkadia.xyz/) (zooming artscape)
+* [Bacteria](http://source.codedoodl.es/grgrdvrt/bacteria/index.html)
+* [Generative Boids](http://source.codedoodl.es/tholman/generative-boids/index.html)
+* [Gravitational Fieldss](http://source.codedoodl.es/soulwire/gravitational-field/index.html)
+* [Recursion Toy](http://source.codedoodl.es/soulwire/recursion-toy/index.html)
 
 ## 3D (WebGL)
 
@@ -37,10 +42,11 @@ This is a collection of webpages that work well as screensavers.
 * [Galaxy](https://www.shadertoy.com/view/Xsl3zX) (todo: proper fullscreen for ShaderToy)
 * [Purple Space Zoom](http://glslsandbox.com/e#28423.0)
 * [Vortex](https://www.shadertoy.com/view/llSSRt) (todo: proper fullscreen for ShaderToy, warp your desktop)
+* [Plasmatic Isosurface](http://soulwire.github.io/Plasmatic-Isosurface/) ([GitHub](https://github.com/soulwire/Plasmatic-Isosurface))
 
 ## Other
 
-* [The Return of the Flying Toasters](http://www.masswerk.at/flyer/?8,md,clr)
+* [The Return of the Flying Toasters](http://www.masswerk.at/flyer/?8,md,clr) (DOM)
 * [Infinite Zoom](http://www.infinitezoom.net/) (2D, but made with THREE.js)
 
 -----------------
@@ -56,3 +62,5 @@ Tags are clearly the way to go.
 I would want them to be community-votable though.
 It's the way tags are meant to be.
 [#exceptforhashtags](https://twitter.com/hashtag/exceptforhashtags)
+
+Also, it'd be cool if it saved and restored dat.gui settings (and added a button to reset them).
