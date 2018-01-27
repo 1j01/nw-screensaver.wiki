@@ -1,5 +1,7 @@
 This is a collection of webpages that work well as screensavers.
 
+**Todo:** add Wayback Machine links to more of these... or at least make sure these resources are backed up!
+
 ## General Sources
 
 * [GLSL Sandbox](http://glslsandbox.com/)
@@ -46,8 +48,8 @@ This is a collection of webpages that work well as screensavers.
 
 ## Other
 
-* [The Return of the Flying Toasters](http://www.masswerk.at/flyer/?8,md,clr) (DOM)
-* [Infinite Zoom](http://www.infinitezoom.net/) (2D, but made with THREE.js)
+* [The Return of the Flying Toasters](http://www.masswerk.at/flyer/?8,md,clr) (DOM) ([backup link](https://web.archive.org/web/20180127030904/http://www.masswerk.at/flyer/?8,md,clr))
+* [Infinite Zoom](http://www.infinitezoom.net/) (2D, but made with THREE.js) ([backup link](https://web.archive.org/web/20180127023916/http://www.infinitezoom.net/))
 
 -----------------
 
